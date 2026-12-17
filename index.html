@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Codiafragift | لأن أجمل المشاعر تستحق أجمل الهدايا</title>
+<meta name="description" content="Codiafragift: هدايا مميزة وبوكسات وتوزيعات بتصاميم إبداعية ولمسات شخصية. الخرطوم – شرق النيل.">
+<link rel="icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+:root{--navy:#071627;--navy2:#0d2038;--gold:#c9a45e;--gold2:#e2c88f;--cream:#fbf3e8;--blush:#f4cdd2;--wine:#5a1e2e}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font-family:'Cairo',sans-serif;background:var(--cream);color:var(--navy)}
+.gold-grad{background:linear-gradient(135deg,#e2c88f,#c9a45e 55%,#a9823d)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;padding:.75rem 1.6rem;border-radius:999px;font-weight:700;transition:.25s;cursor:pointer}
+.btn-gold{background:linear-gradient(135deg,#e2c88f,#c9a45e);color:var(--navy)}
+.btn-gold:hover{transform:translateY(-2px);box-shadow:0 10px 24px -8px rgba(201,164,94,.7)}
+.btn-line{border:1.5px solid var(--gold);color:var(--gold2)}
+.btn-line:hover{background:rgba(201,164,94,.12)}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.navlink{color:#e8dcc4;transition:.2s}.navlink:hover{color:var(--gold)}
+.title{font-weight:900;font-size:clamp(1.6rem,4vw,2.4rem)}
+.rule{width:64px;height:3px;background:var(--gold);margin:.8rem auto 0;border-radius:3px}
+.card{background:#fff;border:1px solid #eadcc3;border-radius:1.25rem;padding:1.6rem;transition:.25s}
+.card:hover{border-color:var(--gold);transform:translateY(-4px);box-shadow:0 18px 30px -18px rgba(7,22,39,.35)}
+.ico{width:52px;height:52px;border-radius:14px;display:grid;place-items:center;background:var(--navy);color:var(--gold);font-size:1.5rem}
+.chip{padding:.4rem 1.1rem;border-radius:999px;border:1px solid #d9c59c;font-weight:600;font-size:.9rem;transition:.2s}
+.chip.on,.chip:hover{background:var(--navy);color:var(--gold2);border-color:var(--navy)}
+.work{border-radius:1.25rem;overflow:hidden;background:#fff;border:1px solid #eadcc3;transition:.3s}
+.work.hide{display:none}
+.work .ph{height:190px;display:grid;place-items:center;font-size:3.4rem}
+.field{width:100%;background:rgba(255,255,255,.06);border:1px solid rgba(201,164,94,.35);border-radius:.8rem;padding:.8rem 1rem;color:#fff}
+.field::placeholder{color:#a9b4c4}
+.hero-bg{background:radial-gradient(ellipse at 20% 30%,rgba(201,164,94,.18),transparent 55%),radial-gradient(ellipse at 90% 90%,rgba(244,205,210,.10),transparent 50%),var(--navy)}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+.float{animation:float 5s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){.float{animation:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<!-- الهيدر -->
+<header class="fixed top-0 inset-x-0 z-50" style="background:rgba(7,22,39,.94);backdrop-filter:blur(8px);border-bottom:1px solid rgba(201,164,94,.25)">
+  <div class="max-w-6xl mx-auto px-4 h-[72px] flex items-center justify-between">
+    <a href="#home" aria-label="Codiafragift"><img src="logo.png" alt="Codiafragift" class="h-14 w-auto"></a>
+    <nav class="hidden lg:flex gap-7 font-semibold">
+      <a class="navlink" href="#home">الرئيسية</a><a class="navlink" href="#about">من نحن</a>
+      <a class="navlink" href="#services">خدماتنا</a><a class="navlink" href="#works">أعمالنا</a>
+      <a class="navlink" href="#reviews">آراء العملاء</a><a class="navlink" href="#contact">تواصل معنا</a>
+    </nav>
+    <div class="flex items-center gap-2">
+      <a href="#contact" class="btn btn-gold !py-2 !px-5 text-sm">تواصل معنا</a>
+      <button id="menuBtn" class="lg:hidden text-2xl text-[var(--gold)] px-2" aria-label="القائمة">☰</button>
+    </div>
+  </div>
+  <nav id="mobileNav" class="hidden lg:hidden px-4 pb-4 flex-col gap-3 font-semibold border-t border-[rgba(201,164,94,.2)] pt-3">
+    <a class="navlink" href="#home">الرئيسية</a><a class="navlink" href="#about">من نحن</a>
+    <a class="navlink" href="#services">خدماتنا</a><a class="navlink" href="#works">أعمالنا</a>
+    <a class="navlink" href="#reviews">آراء العملاء</a><a class="navlink" href="#contact">تواصل معنا</a>
+  </nav>
+</header>
+
+<!-- البانر الرئيسي -->
+<section id="home" class="hero-bg text-white pt-[72px]">
+  <div class="max-w-6xl mx-auto px-4 py-16 md:py-24 grid md:grid-cols-2 gap-10 items-center">
+    <div>
+      <span class="inline-block text-sm px-4 py-1 rounded-full border border-[rgba(201,164,94,.5)] text-[var(--gold2)] mb-5">هدايا · بوكسات · توزيعات</span>
+      <h1 class="font-black leading-[1.35]" style="font-size:clamp(2rem,5.5vw,3.4rem)">
+        <span class="text-[var(--gold)]">لأن أجمل المشاعر</span><br>تستحق أجمل الهدايا
+      </h1>
+      <p class="mt-5 text-[#c9d2de] leading-8 max-w-md">علامة تجارية متخصصة في تقديم الهدايا المميزة والبوكسات والتوزيعات، بتصاميم إبداعية ولمسات شخصية تجعل كل مناسبة ذكرى جميلة.</p>
+      <div class="mt-8 flex flex-wrap gap-3">
+        <a href="#contact" class="btn btn-gold">تواصل معنا</a>
+        <a href="#services" class="btn btn-line">استكشف خدماتنا</a>
+      </div>
+    </div>
+    <div class="flex justify-center">
+      <svg class="float w-72 md:w-96" viewBox="0 0 300 300" fill="none" stroke="#c9a45e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M60 130h180v120H60z"/><path d="M50 100h200v30H50z"/><path d="M150 100v150"/>
+        <path d="M150 100C120 40 70 50 90 85c10 15 40 15 60 15"/><path d="M150 100c30-60 80-50 60-15-10 15-40 15-60 15"/>
+        <path d="M20 270c60-25 100 5 150-10s90-5 115-25" stroke-width="2.5"/>
+        <path d="M250 45l4 12 12 4-12 4-4 12-4-12-12-4 12-4z" fill="#c9a45e" stroke="none"/>
+        <path d="M40 60l3 8 8 3-8 3-3 8-3-8-8-3 8-3z" fill="#e2c88f" stroke="none"/>
+        <path d="M150 215c-18-12-24-24-14-31 7-5 14-1 14 5 0-6 7-10 14-5 10 7 4 19-14 31z" fill="#f4cdd2" stroke="none"/>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- شركاء النجاح -->
+<section class="bg-[var(--navy2)] border-y border-[rgba(201,164,94,.3)] py-8">
+  <div class="max-w-6xl mx-auto px-4">
+    <p class="text-center text-[var(--gold)] font-bold mb-5">شركاء النجاح</p>
+    <!-- عدّل أسماء الشركاء هنا -->
+    <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-3 text-center text-[#b9c3d1] font-semibold">
+      <div class="py-3 rounded-xl border border-[rgba(201,164,94,.25)]">شريك 1</div><div class="py-3 rounded-xl border border-[rgba(201,164,94,.25)]">شريك 2</div>
+      <div class="py-3 rounded-xl border border-[rgba(201,164,94,.25)]">شريك 3</div><div class="py-3 rounded-xl border border-[rgba(201,164,94,.25)]">شريك 4</div>
+      <div class="py-3 rounded-xl border border-[rgba(201,164,94,.25)]">شريك 5</div><div class="py-3 rounded-xl border border-[rgba(201,164,94,.25)]">شريك 6</div>
+    </div>
+  </div>
+</section>
+
+<!-- من نحن -->
+<section id="about" class="py-20">
+  <div class="max-w-6xl mx-auto px-4 grid md:grid-cols-2 gap-10 items-center">
+    <div class="rounded-3xl p-10 text-center" style="background:linear-gradient(145deg,var(--blush),#fff2e2);border:1px solid #eadcc3">
+      <img src="logo.png" alt="شعار Codiafragift" class="mx-auto w-64 rounded-2xl shadow-xl">
+    </div>
+    <div>
+      <h2 class="title">شريكك في صناعة الذكريات الجميلة</h2>
+      <p class="mt-4 leading-8 text-[#3a4658]">Codiafragift علامة تجارية متخصصة في تقديم الهدايا المميزة والبوكسات والتوزيعات، بتصاميم إبداعية ولمسات شخصية تجعل كل مناسبة ذكرى جميلة.</p>
+      <ul class="mt-6 space-y-3 font-semibold">
+        <li class="flex gap-3"><span class="text-[var(--gold)]">✔</span>تصاميم إبداعية تناسب كل مناسبة</li>
+        <li class="flex gap-3"><span class="text-[var(--gold)]">✔</span>لمسات شخصية وأسماء مخصصة</li>
+        <li class="flex gap-3"><span class="text-[var(--gold)]">✔</span>تنسيق وتغليف أنيق</li>
+        <li class="flex gap-3"><span class="text-[var(--gold)]">✔</span>تواصل مباشر عبر الواتساب</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- خدماتنا -->
+<section id="services" class="py-20 bg-white">
+  <div class="max-w-6xl mx-auto px-4">
+    <div class="text-center mb-12"><h2 class="title">خدماتنا</h2><p class="mt-2 text-[#5b6677]">هدايا لكل مناسبة ولكل شعور</p><div class="rule"></div></div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="card"><div class="ico">🎀</div><h3 class="mt-4 font-bold text-lg">تنسيق وتصميم الهدايا</h3></div>
+      <div class="card"><div class="ico">🎁</div><h3 class="mt-4 font-bold text-lg">بوكسات الهدايا</h3></div>
+      <div class="card"><div class="ico">🎂</div><h3 class="mt-4 font-bold text-lg">هدايا أعياد الميلاد</h3></div>
+      <div class="card"><div class="ico">🎓</div><h3 class="mt-4 font-bold text-lg">هدايا التخرج والنجاح</h3></div>
+      <div class="card"><div class="ico">✍️</div><h3 class="mt-4 font-bold text-lg">الهدايا المخصصة بالأسماء</h3></div>
+      <div class="card"><div class="ico">🎉</div><h3 class="mt-4 font-bold text-lg">توزيعات المناسبات والفعاليات</h3></div>
+    </div>
+  </div>
+</section>
+
+<!-- الإحصائيات (أرقام تجريبية: عدّلها من data-n) -->
+<section class="bg-[var(--navy)] py-14 border-y-4 border-[var(--gold)]">
+  <div class="max-w-6xl mx-auto px-4 grid grid-cols-2 md:grid-cols-4 gap-4 text-center">
+    <div class="rounded-2xl p-6 border border-[rgba(201,164,94,.3)]"><div class="text-4xl font-black text-[var(--gold)]"><span data-n="500">0</span>+</div><div class="mt-1 text-[#c9d2de]">هدية تم تجهيزها</div></div>
+    <div class="rounded-2xl p-6 border border-[rgba(201,164,94,.3)]"><div class="text-4xl font-black text-[var(--gold)]"><span data-n="200">0</span>+</div><div class="mt-1 text-[#c9d2de]">عميل سعيد</div></div>
+    <div class="rounded-2xl p-6 border border-[rgba(201,164,94,.3)]"><div class="text-4xl font-black text-[var(--gold)]"><span data-n="6">0</span></div><div class="mt-1 text-[#c9d2de]">خدمات متنوعة</div></div>
+    <div class="rounded-2xl p-6 border border-[rgba(201,164,94,.3)]"><div class="text-4xl font-black text-[var(--gold)]"><span data-n="98">0</span>%</div><div class="mt-1 text-[#c9d2de]">نسبة رضا العملاء</div></div>
+  </div>
+</section>
+
+<!-- أحدث الأعمال -->
+<section id="works" class="py-20">
+  <div class="max-w-6xl mx-auto px-4">
+    <div class="text-center mb-8"><h2 class="title">أحدث أعمالنا</h2><p class="mt-2 text-[#5b6677]">نماذج من تنسيقاتنا وتصاميمنا</p><div class="rule"></div></div>
+    <div id="filters" class="flex flex-wrap justify-center gap-2 mb-10">
+      <button class="chip on" data-f="all">الكل</button><button class="chip" data-f="box">بوكسات</button>
+      <button class="chip" data-f="bday">أعياد الميلاد</button><button class="chip" data-f="grad">التخرج</button>
+      <button class="chip" data-f="custom">مخصصة</button>
+    </div>
+    <!-- استبدل كل .ph بصورة: <img src="work1.jpg" class="w-full h-[190px] object-cover"> -->
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <article class="work" data-c="box"><div class="ph" style="background:linear-gradient(135deg,#0d2038,#071627)">🎁</div><div class="p-4"><span class="text-xs text-[#a9823d] font-bold">بوكسات</span><h3 class="font-bold mt-1">بوكس هدايا فاخر</h3></div></article>
+      <article class="work" data-c="bday"><div class="ph" style="background:linear-gradient(135deg,var(--blush),#fde7e9)">🎂</div><div class="p-4"><span class="text-xs text-[#a9823d] font-bold">أعياد الميلاد</span><h3 class="font-bold mt-1">تنسيق هدية عيد ميلاد</h3></div></article>
+      <article class="work" data-c="grad"><div class="ph" style="background:linear-gradient(135deg,#e2c88f,#c9a45e)">🎓</div><div class="p-4"><span class="text-xs text-[#a9823d] font-bold">التخرج</span><h3 class="font-bold mt-1">هدية تخرج مميزة</h3></div></article>
+      <article class="work" data-c="custom"><div class="ph" style="background:linear-gradient(135deg,#fff2e2,#f0dcb8)">✍️</div><div class="p-4"><span class="text-xs text-[#a9823d] font-bold">مخصصة</span><h3 class="font-bold mt-1">هدية مطبوع عليها اسم</h3></div></article>
+      <article class="work" data-c="box"><div class="ph" style="background:linear-gradient(135deg,#5a1e2e,#2a0e16)">🎀</div><div class="p-4"><span class="text-xs text-[#a9823d] font-bold">بوكسات</span><h3 class="font-bold mt-1">بوكس الذكرى الجميلة</h3></div></article>
+      <article class="work" data-c="bday"><div class="ph" style="background:linear-gradient(135deg,#fde7e9,var(--blush))">🎉</div><div class="p-4"><span class="text-xs text-[#a9823d] font-bold">أعياد الميلاد</span><h3 class="font-bold mt-1">توزيعات حفلة</h3></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- آراء العملاء (نصوص تجريبية: استبدلها بآراء حقيقية) -->
+<section id="reviews" class="py-20 bg-white">
+  <div class="max-w-6xl mx-auto px-4">
+    <div class="text-center mb-12"><h2 class="title">آراء عملائنا</h2><p class="mt-2 text-[#5b6677]">ماذا يقول عملاؤنا عن تجربتهم معنا</p><div class="rule"></div></div>
+    <div class="grid md:grid-cols-3 gap-5">
+      <div class="card"><div class="text-4xl text-[var(--gold)] leading-none">”</div><p class="leading-8 text-[#3a4658]">تنسيق أنيق وتغليف راقٍ، والهدية وصلت في موعدها وأسعدت من أهديتها له.</p><div class="mt-3 text-[var(--gold)]">★★★★★</div><div class="font-bold mt-1">عميل/ة كريم/ة</div></div>
+      <div class="card"><div class="text-4xl text-[var(--gold)] leading-none">”</div><p class="leading-8 text-[#3a4658]">طلبت هدايا مخصصة بالأسماء لحفل تخرج، وكانت التفاصيل مرتبة وجميلة جداً.</p><div class="mt-3 text-[var(--gold)]">★★★★★</div><div class="font-bold mt-1">عميل/ة كريم/ة</div></div>
+      <div class="card"><div class="text-4xl text-[var(--gold)] leading-none">”</div><p class="leading-8 text-[#3a4658]">توزيعات المناسبة كانت مميزة وتفاعل معها الجميع. تعامل راقٍ وسريع.</p><div class="mt-3 text-[var(--gold)]">★★★★★</div><div class="font-bold mt-1">عميل/ة كريم/ة</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- التواصل والفوتر -->
+<section id="contact" class="bg-[var(--navy)] text-white pt-16">
+  <div class="max-w-6xl mx-auto px-4">
+    <div class="rounded-3xl p-6 md:p-10 grid md:grid-cols-2 gap-8 border border-[rgba(201,164,94,.45)]" style="background:var(--navy2)">
+      <div>
+        <h2 class="title text-[var(--gold)]">تواصل معنا</h2>
+        <p class="mt-3 text-[#c9d2de] leading-8">أخبرنا بمناسبتك وسنجهّز لك هدية تليق بها. تصلنا رسالتك مباشرة على الواتساب.</p>
+        <div class="mt-6 space-y-3 text-[#e8dcc4]">
+          <a class="flex gap-3 hover:text-[var(--gold)]" href="https://wa.me/249126659604" target="_blank" rel="noopener">📱 <span dir="ltr">0126659604</span></a>
+          <a class="flex gap-3 hover:text-[var(--gold)]" href="mailto:Codiafra32@gmail.com">✉️ <span dir="ltr">Codiafra32@gmail.com</span></a>
+          <div class="flex gap-3">📍 السودان – الخرطوم – شرق النيل</div>
+        </div>
+      </div>
+      <form id="form" class="space-y-3">
+        <input class="field" id="n" placeholder="الاسم" required>
+        <select class="field" id="s"><option class="text-black">تنسيق وتصميم الهدايا</option><option class="text-black">بوكسات الهدايا</option><option class="text-black">هدايا أعياد الميلاد</option><option class="text-black">هدايا التخرج والنجاح</option><option class="text-black">الهدايا المخصصة بالأسماء</option><option class="text-black">توزيعات المناسبات والفعاليات</option></select>
+        <textarea class="field" id="m" rows="3" placeholder="اكتب تفاصيل طلبك" required></textarea>
+        <button class="btn btn-gold w-full" type="submit">إرسال عبر الواتساب</button>
+      </form>
+    </div>
+  </div>
+  <footer class="max-w-6xl mx-auto px-4 mt-12 pb-8 text-center">
+    <img src="logo.png" alt="Codiafragift" class="h-28 w-auto mx-auto">
+    <nav class="flex flex-wrap justify-center gap-6 mt-4 font-semibold text-[#e8dcc4]">
+      <a class="navlink" href="#home">الرئيسية</a><a class="navlink" href="#about">من نحن</a><a class="navlink" href="#services">خدماتنا</a><a class="navlink" href="#works">أعمالنا</a><a class="navlink" href="#reviews">آراء العملاء</a>
+    </nav>
+    <p class="mt-6 text-sm text-[#8d9bb0] border-t border-[rgba(201,164,94,.2)] pt-5">© 2026 Codiafragift. جميع الحقوق محفوظة.</p>
+  </footer>
+</section>
+
+<a href="https://wa.me/249126659604" target="_blank" rel="noopener" aria-label="واتساب" class="fixed bottom-5 left-5 z-50 w-14 h-14 rounded-full grid place-items-center text-2xl gold-grad shadow-xl">💬</a>
+
+<script>
+// قائمة الجوال
+const mb=document.getElementById('mobileNav');
+document.getElementById('menuBtn').onclick=()=>{mb.classList.toggle('hidden');mb.classList.toggle('flex')};
+mb.querySelectorAll('a').forEach(a=>a.onclick=()=>{mb.classList.add('hidden');mb.classList.remove('flex')});
+// فلتر الأعمال
+document.querySelectorAll('#filters .chip').forEach(b=>b.onclick=()=>{
+  document.querySelectorAll('#filters .chip').forEach(x=>x.classList.remove('on'));b.classList.add('on');
+  document.querySelectorAll('.work').forEach(w=>w.classList.toggle('hide',b.dataset.f!=='all'&&w.dataset.c!==b.dataset.f));
+});
+// عدّاد الأرقام
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;io.unobserve(e.target);
+  const t=+e.target.dataset.n;let c=0;const st=Math.max(1,Math.ceil(t/50));
+  const i=setInterval(()=>{c=Math.min(t,c+st);e.target.textContent=c;if(c>=t)clearInterval(i)},30)}),{threshold:.5});
+document.querySelectorAll('[data-n]').forEach(el=>io.observe(el));
+// نموذج التواصل → واتساب
+document.getElementById('form').onsubmit=e=>{e.preventDefault();
+  const t=`مرحباً Codiafragift، أنا ${n.value}.\nالخدمة: ${s.value}\n${m.value}`;
+  window.open('https://wa.me/249126659604?text='+encodeURIComponent(t),'_blank')};
+</script>
+</body>
+</html>
